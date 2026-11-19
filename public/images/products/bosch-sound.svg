@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <!-- Table shadow -->
+  <ellipse cx="200" cy="245" rx="130" ry="14" fill="#94A3B8" opacity="0.4" />
+
+  <!-- Base Unit (Console) -->
+  <path d="M 120 240 L 280 240 L 260 170 L 140 170 Z" fill="#1E293B" stroke="#475569" stroke-width="2" />
+  
+  <!-- Touchscreen on Unit -->
+  <polygon points="150,180 250,180 260,215 140,215" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+  <!-- Delegate Screen graphics -->
+  <rect x="165" y="190" width="70" height="15" rx="3" fill="#167D8D" opacity="0.6" />
+  <text x="200" y="201" font-family="system-ui, sans-serif" font-weight="700" font-size="8" fill="#FFFFFF" text-anchor="middle">DELEGATE ACTIVE</text>
+
+  <!-- Push to Talk Button -->
+  <ellipse cx="200" cy="228" rx="20" ry="6" fill="#10B981" stroke="#059669" stroke-width="1.5" />
+
+  <!-- Gooseneck Flexible Stem -->
+  <path d="M 200 170 C 200 130 220 90 200 50" fill="none" stroke="#334155" stroke-width="8" stroke-linecap="round" />
+  <path d="M 200 170 C 200 130 220 90 200 50" fill="none" stroke="#64748B" stroke-width="4" stroke-dasharray="6,4" stroke-linecap="round" />
+
+  <!-- Microphone Head -->
+  <rect x="185" y="30" width="30" height="25" rx="6" fill="#0F172A" stroke="#475569" stroke-width="2" />
+  <!-- Illuminated LED Light Ring -->
+  <rect x="183" y="48" width="34" height="6" rx="2" fill="#EF4444" stroke="#DC2626" stroke-width="1" />
+
+  <!-- Wireless Signal Icon -->
+  <path d="M 260 90 C 275 80 290 80 305 90" fill="none" stroke="#0284C7" stroke-width="3" stroke-linecap="round" />
+  <path d="M 268 100 C 278 92 288 92 298 100" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="283" cy="110" r="3" fill="#0284C7" />
+</svg>
+

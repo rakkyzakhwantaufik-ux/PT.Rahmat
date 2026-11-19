@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 680" width="100%" height="100%">
+  <defs>
+    <!-- Shadow & Gradients -->
+    <filter id="cardShadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+    <linearGradient id="qrisRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA1D25" />
+      <stop offset="100%" stop-color="#C4131A" />
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="480" height="680" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#cardShadow)" />
+
+  <!-- Top QRIS Header Band -->
+  <path d="M 0 24 C 0 10.745 10.745 0 24 0 L 456 0 C 469.255 0 480 10.745 480 24 L 480 84 L 0 84 Z" fill="url(#qrisRed)" />
+
+  <!-- QRIS Header Text & GPN Badge -->
+  <g transform="translate(32, 22)">
+    <!-- QRIS Logo Typography -->
+    <text x="0" y="38" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="34" fill="#FFFFFF" letter-spacing="1">QRIS</text>
+    <text x="100" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="10" fill="#FFFFFF" opacity="0.9">STANDAR PEMBAYARAN</text>
+    <text x="100" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="12" fill="#FFFFFF">NASIONAL INDONESIA</text>
+
+    <!-- GPN Logo Graphic -->
+    <g transform="translate(350, 4)">
+      <rect x="0" y="0" width="66" height="38" rx="6" fill="#FFFFFF" />
+      <path d="M 12 12 L 28 12 L 24 26 L 8 26 Z" fill="#EA1D25" />
+      <path d="M 28 12 L 44 12 L 40 26 L 24 26 Z" fill="#1E3A8A" />
+      <text x="47" y="24" font-family="sans-serif" font-weight="900" font-size="11" fill="#EA1D25">GPN</text>
+    </g>
+  </g>
+
+  <!-- Merchant Info Container -->
+  <g transform="translate(0, 100)">
+    <text x="240" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="18" fill="#0F172A" letter-spacing="0.5">
+      PT. RAHMAT ELECTRONICS INDONESIA
+    </text>
+    <text x="240" y="44" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="12" fill="#64748B">
+      NMID: ID1020261110099
+    </text>
+    <text x="240" y="60" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="11" fill="#167D8D">
+      A01 | KAWASAN INDUSTRI DELTA SILICON 2 BEKASI
+    </text>
+  </g>
+
+  <!-- QR Code Frame -->
+  <rect x="70" y="180" width="340" height="340" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  
+  <!-- Realistic QR Code Graphic Pattern -->
+  <g transform="translate(100, 210)">
+    <!-- Top-Left Finder -->
+    <rect x="0" y="0" width="70" height="70" rx="8" fill="#0F172A" />
+    <rect x="10" y="10" width="50" height="50" rx="4" fill="#FFFFFF" />
+    <rect x="20" y="20" width="30" height="30" rx="2" fill="#0F172A" />
+
+    <!-- Top-Right Finder -->
+    <rect x="210" y="0" width="70" height="70" rx="8" fill="#0F172A" />
+    <rect x="220" y="10" width="50" height="50" rx="4" fill="#FFFFFF" />
+    <rect x="230" y="20" width="30" height="30" rx="2" fill="#0F172A" />
+
+    <!-- Bottom-Left Finder -->
+    <rect x="0" y="210" width="70" height="70" rx="8" fill="#0F172A" />
+    <rect x="10" y="220" width="50" height="50" rx="4" fill="#FFFFFF" />
+    <rect x="20" y="230" width="30" height="30" rx="2" fill="#0F172A" />
+
+    <!-- Data Matrix Patterns -->
+    <!-- Col 1 -->
+    <rect x="85" y="5" width="10" height="10" fill="#0F172A" />
+    <rect x="105" y="5" width="20" height="10" fill="#0F172A" />
+    <rect x="135" y="5" width="10" height="20" fill="#0F172A" />
+    <rect x="155" y="5" width="30" height="10" fill="#0F172A" />
+    <rect x="195" y="5" width="10" height="10" fill="#0F172A" />
+
+    <rect x="85" y="25" width="30" height="10" fill="#0F172A" />
+    <rect x="125" y="25" width="10" height="10" fill="#0F172A" />
+    <rect x="145" y="25" width="20" height="20" fill="#0F172A" />
+    <rect x="185" y="25" width="10" height="30" fill="#0F172A" />
+
+    <rect x="85" y="45" width="10" height="20" fill="#0F172A" />
+    <rect x="105" y="55" width="30" height="10" fill="#0F172A" />
+    <rect x="145" y="55" width="10" height="10" fill="#0F172A" />
+    <rect x="165" y="45" width="20" height="10" fill="#0F172A" />
+
+    <!-- Timing Patterns -->
+    <rect x="80" y="30" width="120" height="8" fill="#0F172A" stroke="#FFFFFF" stroke-dasharray="10,10" />
+    <rect x="30" y="80" width="8" height="120" fill="#0F172A" stroke="#FFFFFF" stroke-dasharray="10,10" />
+
+    <!-- Middle Data Grid -->
+    <rect x="5" y="85" width="20" height="10" fill="#0F172A" />
+    <rect x="35" y="85" width="10" height="20" fill="#0F172A" />
+    <rect x="55" y="85" width="20" height="10" fill="#0F172A" />
+    <rect x="85" y="85" width="20" height="20" fill="#0F172A" />
+    <rect x="115" y="85" width="50" height="15" fill="#0F172A" />
+    <rect x="175" y="85" width="15" height="15" fill="#0F172A" />
+    <rect x="200" y="85" width="25" height="10" fill="#0F172A" />
+    <rect x="235" y="85" width="40" height="20" fill="#0F172A" />
+
+    <rect x="5" y="115" width="10" height="30" fill="#0F172A" />
+    <rect x="25" y="115" width="30" height="10" fill="#0F172A" />
+    <rect x="65" y="125" width="20" height="20" fill="#0F172A" />
+    <rect x="95" y="115" width="20" height="10" fill="#0F172A" />
+    <rect x="125" y="115" width="30" height="30" fill="#0F172A" />
+    <rect x="165" y="115" width="20" height="10" fill="#0F172A" />
+    <rect x="195" y="115" width="30" height="20" fill="#0F172A" />
+    <rect x="235" y="115" width="15" height="35" fill="#0F172A" />
+    <rect x="260" y="125" width="15" height="15" fill="#0F172A" />
+
+    <rect x="15" y="155" width="20" height="20" fill="#0F172A" />
+    <rect x="45" y="155" width="40" height="10" fill="#0F172A" />
+    <rect x="95" y="145" width="20" height="30" fill="#0F172A" />
+    <rect x="125" y="155" width="20" height="15" fill="#0F172A" />
+    <rect x="155" y="155" width="30" height="10" fill="#0F172A" />
+    <rect x="195" y="145" width="15" height="25" fill="#0F172A" />
+    <rect x="220" y="155" width="30" height="20" fill="#0F172A" />
+    <rect x="260" y="150" width="15" height="30" fill="#0F172A" />
+
+    <rect x="5" y="185" width="30" height="15" fill="#0F172A" />
+    <rect x="45" y="175" width="20" height="25" fill="#0F172A" />
+    <rect x="75" y="185" width="30" height="15" fill="#0F172A" />
+    <rect x="115" y="185" width="20" height="15" fill="#0F172A" />
+    <rect x="145" y="175" width="40" height="20" fill="#0F172A" />
+    <rect x="195" y="185" width="25" height="15" fill="#0F172A" />
+    <rect x="230" y="185" width="45" height="15" fill="#0F172A" />
+
+    <!-- Bottom Right Alignment Grid -->
+    <rect x="190" y="190" width="50" height="50" rx="4" fill="#0F172A" />
+    <rect x="200" y="200" width="30" height="30" rx="2" fill="#FFFFFF" />
+    <rect x="210" y="210" width="10" height="10" fill="#0F172A" />
+
+    <rect x="85" y="215" width="30" height="20" fill="#0F172A" />
+    <rect x="125" y="215" width="20" height="10" fill="#0F172A" />
+    <rect x="155" y="215" width="25" height="30" fill="#0F172A" />
+    <rect x="85" y="245" width="15" height="25" fill="#0F172A" />
+    <rect x="110" y="245" width="35" height="15" fill="#0F172A" />
+    <rect x="155" y="255" width="25" height="15" fill="#0F172A" />
+    <rect x="190" y="250" width="30" height="20" fill="#0F172A" />
+    <rect x="230" y="245" width="40" height="25" fill="#0F172A" />
+
+    <!-- Center QRIS Badge Icon -->
+    <rect x="115" y="115" width="50" height="50" rx="8" fill="#FFFFFF" stroke="#EA1D25" stroke-width="2" />
+    <text x="140" y="145" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="13" fill="#EA1D25">QRIS</text>
+  </g>
+
+  <!-- Supported Apps Strip -->
+  <g transform="translate(40, 540)">
+    <rect x="0" y="0" width="400" height="42" rx="10" fill="#F1F5F9" />
+    <text x="200" y="18" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" fill="#334155" letter-spacing="0.5">
+      SATU QRIS UNTUK SEMUA APLIKASI PEMBAYARAN
+    </text>
+    <text x="200" y="32" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="10" fill="#64748B">
+      BCA • Mandiri • BRI • BNI • BSI • GoPay • OVO • Dana • ShopeePay • LinkAja
+    </text>
+  </g>
+
+  <!-- Official Bottom Accreditation -->
+  <g transform="translate(0, 610)">
+    <line x1="40" y1="0" x2="440" y2="0" stroke="#E2E8F0" stroke-width="1" />
+    <text x="240" y="24" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="11" fill="#64748B">
+      DICETAK OLEH: BANK INDONESIA / ASPI RESMI
+    </text>
+    <text x="240" y="42" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="10" fill="#94A3B8">
+      Verifikasi status transaksi otomatis &amp; manual 24/7 di portal resmi PT. Rahmat
+    </text>
+  </g>
+</svg>
+

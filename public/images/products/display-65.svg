@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2837" />
+      <stop offset="50%" stop-color="#167D8D" />
+      <stop offset="100%" stop-color="#0A424F" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Bezel Frame -->
+  <rect x="30" y="25" width="340" height="205" rx="8" fill="url(#bezelGrad)" stroke="#334155" stroke-width="2" />
+  
+  <!-- Screen Display -->
+  <rect x="38" y="33" width="324" height="185" rx="4" fill="url(#screenGrad)" />
+  
+  <!-- Screen UI Mockup Elements -->
+  <!-- Top bar -->
+  <rect x="50" y="45" width="70" height="12" rx="3" fill="#FFFFFF" opacity="0.3" />
+  <circle cx="335" cy="51" r="5" fill="#10B981" />
+  <circle cx="348" cy="51" r="5" fill="#38BDF8" />
+  
+  <!-- Center Chart / Presentation Mockup -->
+  <path d="M 60 170 L 120 120 L 170 145 L 240 85 L 300 110 L 340 70" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 60 170 L 120 120 L 170 145 L 240 85 L 300 110 L 340 70 L 340 185 L 60 185 Z" fill="#FFFFFF" opacity="0.1" />
+  
+  <!-- 4K UHD Badge on Screen -->
+  <rect x="52" y="70" width="54" height="20" rx="4" fill="#0F172A" opacity="0.8" />
+  <text x="79" y="84" font-family="system-ui, sans-serif" font-weight="900" font-size="10" fill="#38BDF8" text-anchor="middle">4K UHD</text>
+  
+  <!-- Interactive Pen Indicator -->
+  <circle cx="240" cy="85" r="8" fill="#FFFFFF" opacity="0.8" />
+  <circle cx="240" cy="85" r="4" fill="#0284C7" />
+  
+  <!-- Soundbar Grill below display -->
+  <rect x="140" y="222" width="120" height="5" rx="2.5" fill="#475569" />
+  
+  <!-- Stand Legs -->
+  <path d="M 185 230 L 170 275 L 140 285" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M 215 230 L 230 275 L 260 285" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <!-- Base Plate -->
+  <ellipse cx="200" cy="285" rx="75" ry="6" fill="#334155" opacity="0.6" />
+</svg>
+

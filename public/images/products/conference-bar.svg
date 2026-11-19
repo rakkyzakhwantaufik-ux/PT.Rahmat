@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Desk Surface Shadow -->
+  <ellipse cx="200" cy="225" rx="150" ry="10" fill="#94A3B8" opacity="0.4" />
+
+  <!-- Mount Stand Under Bar -->
+  <rect x="180" y="180" width="40" height="40" rx="4" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+  <rect x="150" y="215" width="100" height="8" rx="4" fill="#334155" />
+
+  <!-- Main Soundbar Body -->
+  <rect x="40" y="110" width="320" height="75" rx="20" fill="url(#barGrad)" stroke="#475569" stroke-width="2" />
+  
+  <!-- Left Speaker Grille Pattern -->
+  <g fill="#475569">
+    <circle cx="70" cy="148" r="3" />
+    <circle cx="85" cy="148" r="3" />
+    <circle cx="100" cy="148" r="3" />
+    <circle cx="115" cy="148" r="3" />
+    <circle cx="130" cy="148" r="3" />
+    <circle cx="78" cy="135" r="2.5" />
+    <circle cx="93" cy="135" r="2.5" />
+    <circle cx="108" cy="135" r="2.5" />
+    <circle cx="123" cy="135" r="2.5" />
+    <circle cx="78" cy="160" r="2.5" />
+    <circle cx="93" cy="160" r="2.5" />
+    <circle cx="108" cy="160" r="2.5" />
+    <circle cx="123" cy="160" r="2.5" />
+  </g>
+
+  <!-- Right Speaker Grille Pattern -->
+  <g fill="#475569">
+    <circle cx="270" cy="148" r="3" />
+    <circle cx="285" cy="148" r="3" />
+    <circle cx="300" cy="148" r="3" />
+    <circle cx="315" cy="148" r="3" />
+    <circle cx="330" cy="148" r="3" />
+    <circle cx="278" cy="135" r="2.5" />
+    <circle cx="293" cy="135" r="2.5" />
+    <circle cx="308" cy="135" r="2.5" />
+    <circle cx="323" cy="135" r="2.5" />
+    <circle cx="278" cy="160" r="2.5" />
+    <circle cx="293" cy="160" r="2.5" />
+    <circle cx="308" cy="160" r="2.5" />
+    <circle cx="323" cy="160" r="2.5" />
+  </g>
+
+  <!-- Center PTZ Camera Housing -->
+  <circle cx="200" cy="147" r="32" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+  <circle cx="200" cy="147" r="24" fill="#0284C7" opacity="0.3" />
+  <circle cx="200" cy="147" r="16" fill="#0369A1" />
+  <!-- Lens reflection -->
+  <circle cx="194" cy="141" r="5" fill="#FFFFFF" opacity="0.8" />
+  <circle cx="204" cy="151" r="2" fill="#FFFFFF" opacity="0.5" />
+
+  <!-- Multi-Array Beamforming Microphone dots on top -->
+  <circle cx="160" cy="116" r="2" fill="#10B981" />
+  <circle cx="180" cy="116" r="2" fill="#10B981" />
+  <circle cx="220" cy="116" r="2" fill="#10B981" />
+  <circle cx="240" cy="116" r="2" fill="#10B981" />
+
+  <!-- AI Smart Framing Badge -->
+  <rect x="165" y="60" width="70" height="22" rx="6" fill="#0F172A" stroke="#167D8D" stroke-width="1.5" />
+  <text x="200" y="75" font-family="system-ui, sans-serif" font-weight="800" font-size="9" fill="#38BDF8" text-anchor="middle">AI 4K TRACKING</text>
+</svg>
+
