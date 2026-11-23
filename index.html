@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT. Rahmat Electronics Indonesia - Official Enterprise Corporate Profile</title>
+  <meta name="description" content="Distributor resmi dan pusat layanan terpadu perangkat elektronik konsumen, peralatan kantor cerdas, dan integrasi audio-visual terdepan bergaransi resmi di Indonesia." />
+  
+  <!-- Favicon & Webfonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: "#006370",
+              dark: "#004e5a",
+              light: "#167d8d",
+              fixed: "#a1efff",
+            },
+            secondary: {
+              DEFAULT: "#1e293b",
+              muted: "#64748b",
+              container: "#d1e4fb",
+            },
+            surface: {
+              DEFAULT: "#f8fafc",
+              subdued: "#f1f5f9",
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @keyframes pulseSlow {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+    .animate-pulse-slow { animation: pulseSlow 3s infinite ease-in-out; }
+    
+    /* Preloader styling */
+    #preloader {
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+    #preloader.fade-out {
+      opacity: 0;
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body class="bg-surface font-sans text-secondary antialiased selection:bg-primary-fixed selection:text-secondary">
+
+  <!-- PRELOADER ANIMATION -->
+  <div id="preloader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-white">
+    <div class="relative w-20 h-20 mb-4 flex items-center justify-center">
+      <div class="absolute inset-0 rounded-full border-4 border-primary/20 border-t-primary animate-spin"></div>
+      <img src="public/images/logo.png" alt="PT. Rahmat" class="w-10 h-10 object-contain" onerror="this.src='https://via.placeholder.com/40?text=R'" />
+    </div>
+    <span class="text-sm font-extrabold tracking-wider text-secondary">PT. RAHMAT ELECTRONICS</span>
+    <span class="text-xs text-secondary-muted mt-1 animate-pulse">Memuat ekosistem layanan terpadu...</span>
+  </div>
+
+  <!-- FIXED NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-secondary/10 shadow-sm transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-primary rounded-lg p-1">
+        <div class="h-10 w-36 sm:w-44 flex items-center">
+          <img src="public/images/logo.png" alt="Logo PT. Rahmat" class="h-full w-auto object-contain" onerror="this.src='https://via.placeholder.com/160x40?text=PT.+RAHMAT'" />
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (Clean & Concise) -->
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-1 xl:gap-2">
+        <a href="#home" class="px-3.5 py-2 rounded-lg text-sm font-medium text-secondary hover:text-primary hover:bg-secondary-container/40 transition-colors">Home</a>
+        <a href="#about" class="px-3.5 py-2 rounded-lg text-sm font-medium text-secondary hover:text-primary hover:bg-secondary-container/40 transition-colors">Tentang Kami</a>
+        <a href="#services" class="px-3.5 py-2 rounded-lg text-sm font-medium text-secondary hover:text-primary hover:bg-secondary-container/40 transition-colors">Layanan</a>
+        <a href="#catalog" class="px-3.5 py-2 rounded-lg text-sm font-medium text-secondary hover:text-primary hover:bg-secondary-container/40 transition-colors">Katalog &amp; Harga</a>
+        <a href="#contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-secondary hover:text-primary hover:bg-secondary-container/40 transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Right Action CTA -->
+      <div class="hidden lg:flex items-center gap-3">
+        <button onclick="openOrderModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-primary bg-secondary-container/60 hover:bg-secondary-container rounded-xl transition-all shadow-sm">
+          <span class="material-symbols-outlined text-[16px]">qr_code_2</span>
+          <span>Pesan &amp; QRIS</span>
+        </button>
+
+        <button onclick="openLoginModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-secondary hover:text-primary rounded-xl hover:bg-surface-subdued transition-colors">
+          <span class="material-symbols-outlined text-[16px] text-primary">person</span>
+          <span>Portal Masuk</span>
+        </button>
+
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-primary text-white hover:bg-primary-dark transition-all shadow-sm hover:shadow">
+          <span>Konsultasi Proyek</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <div class="flex lg:hidden items-center gap-2">
+        <button onclick="openOrderModal()" class="p-2 text-primary bg-secondary-container/40 rounded-lg">
+          <span class="material-symbols-outlined text-[20px]">qr_code_2</span>
+        </button>
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="p-2 rounded-lg text-secondary hover:bg-surface-subdued">
+          <span class="material-symbols-outlined text-[24px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-b border-secondary/10 bg-white/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-2 shadow-lg">
+      <nav class="flex flex-col space-y-1">
+        <a href="#home" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-lg text-base font-medium text-secondary hover:text-primary hover:bg-secondary-container/40">Home</a>
+        <a href="#about" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-lg text-base font-medium text-secondary hover:text-primary hover:bg-secondary-container/40">Tentang Kami</a>
+        <a href="#services" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-lg text-base font-medium text-secondary hover:text-primary hover:bg-secondary-container/40">Layanan</a>
+        <a href="#catalog" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-lg text-base font-medium text-secondary hover:text-primary hover:bg-secondary-container/40">Katalog &amp; Harga</a>
+        <a href="#contact" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-lg text-base font-medium text-secondary hover:text-primary hover:bg-secondary-container/40">Kontak</a>
+      </nav>
+      <div class="pt-4 border-t border-secondary/10 flex flex-col gap-2">
+        <button onclick="toggleMobileMenu(); openOrderModal()" class="w-full flex items-center justify-center gap-2 py-2.5 text-sm font-bold text-primary bg-secondary-container/70 rounded-xl">
+          <span class="material-symbols-outlined text-[18px]">qr_code_2</span>
+          <span>Pesan Layanan &amp; QRIS</span>
+        </button>
+        <button onclick="toggleMobileMenu(); openLoginModal()" class="w-full flex items-center justify-center gap-2 py-2.5 text-sm font-semibold text-secondary bg-surface-subdued rounded-xl">
+          <span class="material-symbols-outlined text-[18px] text-primary">person</span>
+          <span>Portal Masuk Karyawan</span>
+        </button>
+        <a href="#contact" onclick="toggleMobileMenu()" class="w-full flex items-center justify-center gap-2 py-2.5 text-sm font-bold text-white bg-primary rounded-xl">
+          <span>Konsultasi B2B via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- SECTION 1: HERO -->
+    <section id="home" class="relative pt-12 pb-16 lg:pt-20 lg:pb-24 overflow-hidden bg-gradient-to-b from-white via-surface to-surface">
+      <div class="absolute top-10 right-0 w-96 h-96 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none -z-0"></div>
+      <div class="absolute top-1/2 -left-20 w-80 h-80 bg-secondary-container/40 rounded-full blur-3xl pointer-events-none -z-0"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          <!-- Text Column -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container/70 text-secondary w-fit border border-secondary/10">
+              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              <span class="text-xs uppercase tracking-wider font-bold">
+                Distributor Resmi &amp; Solusi Teknologi Korporat
+              </span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-secondary tracking-tight leading-tight">
+              Menghadirkan Solusi Elektronik <span class="text-primary underline decoration-primary/30 decoration-wavy decoration-2">Cerdas &amp; Terpercaya</span> untuk Indonesia
+            </h1>
+
+            <p class="text-base sm:text-lg text-secondary-muted max-w-2xl leading-relaxed">
+              Distributor resmi dan pusat layanan terpadu perangkat elektronik komersial, peralatan kantor cerdas, dan integrasi audio-visual terdepan bergaransi resmi prinsipal di Indonesia.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#catalog" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-base font-bold bg-primary text-white hover:bg-primary-dark transition-all duration-200 shadow-md shadow-primary/20 hover:shadow-lg">
+                <span>Lihat Katalog &amp; Harga Item</span>
+                <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+              </a>
+
+              <button onclick="openOrderModal()" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-base font-bold bg-white text-secondary hover:bg-surface-subdued border border-secondary/20 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-primary text-[20px]">qr_code_2</span>
+                <span>Pemesanan &amp; QRIS</span>
+              </button>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="flex flex-wrap items-center gap-6 pt-4 border-t border-secondary/10">
+              <div class="flex items-center gap-2 text-secondary-muted text-sm font-medium">
+                <span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+                <span>100% Produk Original ATPM</span>
+              </div>
+              <div class="flex items-center gap-2 text-secondary-muted text-sm font-medium">
+                <span class="material-symbols-outlined text-primary text-[20px]">shield_check</span>
+                <span>Garansi Resmi &amp; SLA 24/7</span>
+              </div>
+              <div class="flex items-center gap-2 text-secondary-muted text-sm font-medium">
+                <span class="material-symbols-outlined text-primary text-[20px]">local_shipping</span>
+                <span>Pengiriman Seluruh Nusantara</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image & Showcase -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl bg-secondary/5 group border border-secondary/10">
+              <img src="public/images/hero-showroom.png" alt="Showroom PT. Rahmat" class="w-full h-[400px] lg:h-[480px] object-cover transform transition duration-500 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80'" />
+              
+              <div class="absolute bottom-4 left-4 right-4 bg-secondary/85 backdrop-blur-md p-4 rounded-xl text-white flex items-center justify-between">
+                <div>
+                  <span class="text-[10px] uppercase font-bold tracking-wider text-primary-fixed block">Technology Experience Hub</span>
+                  <span class="text-sm font-bold">Kawasan Industri Delta Silicon 2 Bekasi</span>
+                </div>
+                <a href="#contact" class="w-9 h-9 rounded-full bg-primary flex items-center justify-center hover:bg-primary-dark transition-colors text-white">
+                  <span class="material-symbols-outlined text-[18px]">location_on</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Stats Counter Strip -->
+        <div class="mt-12 bg-white rounded-2xl p-6 sm:p-8 border border-secondary/10 shadow-sm">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 divide-y lg:divide-y-0 lg:divide-x divide-secondary/10">
+            <div class="flex flex-col gap-1 px-2">
+              <span class="text-3xl lg:text-4xl font-extrabold text-primary tracking-tight">25+</span>
+              <span class="text-sm font-bold text-secondary">Tahun Pengalaman</span>
+              <span class="text-xs text-secondary-muted">Pelopor distribusi elektronik sejak 1999</span>
+            </div>
+            <div class="flex flex-col gap-1 px-2 pt-4 lg:pt-0">
+              <span class="text-3xl lg:text-4xl font-extrabold text-primary tracking-tight">100.000+</span>
+              <span class="text-sm font-bold text-secondary">Pelanggan Terlayani</span>
+              <span class="text-xs text-secondary-muted">Sektor korporasi, BUMN &amp; perorangan</span>
+            </div>
+            <div class="flex flex-col gap-1 px-2 pt-4 lg:pt-0">
+              <span class="text-3xl lg:text-4xl font-extrabold text-primary tracking-tight">50+</span>
+              <span class="text-sm font-bold text-secondary">Brand Global Resmi</span>
+              <span class="text-xs text-secondary-muted">Kemitraan prinsipal resmi tingkat utama</span>
+            </div>
+            <div class="flex flex-col gap-1 px-2 pt-4 lg:pt-0">
+              <span class="text-3xl lg:text-4xl font-extrabold text-primary tracking-tight">99.4%</span>
+              <span class="text-sm font-bold text-secondary">Kepuasan Purna Jual</span>
+              <span class="text-xs text-secondary-muted">Standar SLA perbaikan teknis terdepan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUB-HOME NAV QUICK TABS (Tepat di Bawah Home) -->
+    <nav class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-8 mb-12">
+      <div class="bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-6 border border-secondary/15 shadow-xl shadow-secondary/5">
+        <div class="flex items-center justify-between pb-3 mb-4 border-b border-secondary/10">
+          <div class="flex items-center gap-2">
+            <div class="w-6 h-6 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[16px]">explore</span>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-secondary">
+              Pintasan Bagian Khusus
+            </span>
+          </div>
+          <span class="text-[11px] text-secondary-muted hidden sm:inline-block">
+            Pilih tab bagian untuk langsung menuju fitur yang Anda inginkan
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+          <!-- Tab 1: Katalog & Harga Item -->
+          <a href="#catalog" class="group p-3 rounded-xl bg-surface-subdued hover:bg-white border border-secondary/10 hover:border-primary/40 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-white group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center shrink-0 border border-secondary/10 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-secondary group-hover:text-primary transition-colors truncate">Katalog &amp; Harga</span>
+                <span class="text-[10px] text-secondary-muted truncate">Daftar Item &amp; Tarif</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary text-[14px]">arrow_forward</span>
+          </a>
+
+          <!-- Tab 2: Pemesanan & QRIS -->
+          <button onclick="openOrderModal()" class="group p-3 rounded-xl bg-secondary-container/40 hover:bg-white border border-primary/20 hover:border-primary shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2 text-left">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-primary text-white flex items-center justify-center shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">qr_code_2</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-primary truncate">Pemesanan &amp; QRIS</span>
+                <span class="text-[10px] text-secondary-muted truncate">Booking Instan</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-primary text-[14px]">arrow_forward</span>
+          </button>
+
+          <!-- Tab 3: Matriks Garansi -->
+          <a href="#specifications" class="group p-3 rounded-xl bg-surface-subdued hover:bg-white border border-secondary/10 hover:border-primary/40 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-white group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center shrink-0 border border-secondary/10 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">table_chart</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-secondary group-hover:text-primary transition-colors truncate">Matriks SLA</span>
+                <span class="text-[10px] text-secondary-muted truncate">Garansi &amp; Respon</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary text-[14px]">arrow_forward</span>
+          </a>
+
+          <!-- Tab 4: Portofolio -->
+          <a href="#portfolio" class="group p-3 rounded-xl bg-surface-subdued hover:bg-white border border-secondary/10 hover:border-primary/40 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-white group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center shrink-0 border border-secondary/10 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">folder_special</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-secondary group-hover:text-primary transition-colors truncate">Portofolio</span>
+                <span class="text-[10px] text-secondary-muted truncate">Klien Korporat</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary text-[14px]">arrow_forward</span>
+          </a>
+
+          <!-- Tab 5: Berita -->
+          <a href="#news" class="group p-3 rounded-xl bg-surface-subdued hover:bg-white border border-secondary/10 hover:border-primary/40 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-white group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center shrink-0 border border-secondary/10 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">newspaper</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-secondary group-hover:text-primary transition-colors truncate">Berita &amp; Tren</span>
+                <span class="text-[10px] text-secondary-muted truncate">Wawasan Terkini</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary text-[14px]">arrow_forward</span>
+          </a>
+
+          <!-- Tab 6: FAQ -->
+          <a href="#faq" class="group p-3 rounded-xl bg-surface-subdued hover:bg-white border border-secondary/10 hover:border-primary/40 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-white group-hover:bg-primary text-primary group-hover:text-white flex items-center justify-center shrink-0 border border-secondary/10 transition-colors shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">help</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="text-xs font-bold text-secondary group-hover:text-primary transition-colors truncate">Tanya Jawab</span>
+                <span class="text-[10px] text-secondary-muted truncate">FAQ Pengadaan</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-secondary-muted group-hover:text-primary text-[14px]">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION 2: PRINCIPAL PARTNERS TICKER -->
+    <section class="py-8 bg-white border-y border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-xs font-bold uppercase tracking-wider text-secondary-muted mb-6">
+          Kemitraan Prinsipal Resmi Tingkat Utama di Indonesia
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-8 sm:gap-12 opacity-80">
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">SAMSUNG</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">LG ELECTRONICS</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">SONY</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">PANASONIC</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">DAIKIN</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">PHILIPS</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">BOSCH</span>
+          <span class="text-base sm:text-lg font-extrabold text-secondary tracking-widest">HONEYWELL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ABOUT -->
+    <section id="about" class="py-20 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 relative">
+            <div class="rounded-2xl overflow-hidden shadow-xl border border-secondary/10 bg-white">
+              <img src="public/images/about-technician.png" alt="Teknisi PT. Rahmat" class="w-full h-[400px] object-cover" onerror="this.src='https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80'" />
+            </div>
+            <div class="absolute -bottom-6 -right-4 bg-white p-4 rounded-xl border border-secondary/15 shadow-lg max-w-xs">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-[28px]">verified_user</span>
+                <div>
+                  <span class="text-xs font-bold text-secondary block">Laboratorium Pengujian Resmi</span>
+                  <span class="text-[11px] text-secondary-muted">Teknisi bersertifikasi prinsipal global</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-secondary-container/60 text-secondary text-xs font-bold">
+              <span class="material-symbols-outlined text-[16px] text-primary">domain</span>
+              <span>Tentang PT. Rahmat</span>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary tracking-tight">
+              Dedikasi 25 Tahun Membangun Standar Kualitas Elektronik Nasional
+            </h2>
+
+            <p class="text-sm sm:text-base text-secondary-muted leading-relaxed">
+              Didirikan pada tahun 1999, PT. Rahmat Electronics Indonesia berkembang dari distributor perintis menjadi mitra terpercaya bagi ratusan instansi BUMN, kementerian, rumah sakit, dan konglomerasi bisnis swasta.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-xl bg-white border border-secondary/10 shadow-sm">
+                <span class="text-xs font-bold text-secondary block mb-1">Visi Kami</span>
+                <p class="text-xs text-secondary-muted">Menjadi barometer utama ekosistem teknologi elektronik komersial yang mengutamakan reliabilitas dan layanan garansi tanpa batas.</p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white border border-secondary/10 shadow-sm">
+                <span class="text-xs font-bold text-secondary block mb-1">Misi Kami</span>
+                <p class="text-xs text-secondary-muted">Memberikan jaminan suku cadang original, respon teknis cepat berstandar SLA 4 jam, serta integrasi teknologi hemat energi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SERVICES -->
+    <section id="services" class="py-20 bg-white border-t border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Layanan Spesialis</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary tracking-tight mt-3">Solusi Menyeluruh untuk Kebutuhan Bisnis Anda</h2>
+          <p class="text-sm text-secondary-muted mt-2">Empat pilar layanan komprehensif mulai dari penyediaan unit, instalasi mekanikal-elektrikal, hingga kontrak SLA tahunan.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-2xl bg-surface border border-secondary/10 hover:border-primary/40 hover:shadow-lg transition-all">
+            <span class="material-symbols-outlined text-primary text-[32px] mb-3">tv</span>
+            <h3 class="text-base font-bold text-secondary">Distribusi Elektronik Konsumen</h3>
+            <p class="text-xs text-secondary-muted mt-2">Penyediaan smart TV, perangkat audio rumah, dan perlengkapan pendingin retail bergaransi resmi.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-surface border border-secondary/10 hover:border-primary/40 hover:shadow-lg transition-all">
+            <span class="material-symbols-outlined text-primary text-[32px] mb-3">corporate_fare</span>
+            <h3 class="text-base font-bold text-secondary">Pengadaan B2B &amp; Korporat</h3>
+            <p class="text-xs text-secondary-muted mt-2">Tender pengadaan skala besar untuk gedung perkantoran, perhotelan, kampus, dan rumah sakit.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-surface border border-secondary/10 hover:border-primary/40 hover:shadow-lg transition-all">
+            <span class="material-symbols-outlined text-primary text-[32px] mb-3">hub</span>
+            <h3 class="text-base font-bold text-secondary">Integrasi Smart Office &amp; IoT</h3>
+            <p class="text-xs text-secondary-muted mt-2">Pemasangan sistem otomasi ruangan, sensor suhu gedung, dan layar presentasi interaktif.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-surface border border-secondary/10 hover:border-primary/40 hover:shadow-lg transition-all">
+            <span class="material-symbols-outlined text-primary text-[32px] mb-3">build_circle</span>
+            <h3 class="text-base font-bold text-secondary">Service Center Resmi (SLA)</h3>
+            <p class="text-xs text-secondary-muted mt-2">Perbaikan suku cadang asli dengan jaminan teknisi onsite dalam waktu 4 jam dan unit pengganti sementara.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: KATALOG PERANGKAT & TRANSPARANSI HARGA -->
+    <section id="catalog" class="py-20 bg-surface border-t border-secondary/10 scroll-mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center text-center max-w-3xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container text-secondary text-xs font-bold mb-3">
+            <span class="material-symbols-outlined text-[16px] text-primary">sell</span>
+            <span>Katalog Perangkat &amp; Transparansi Harga Resmi</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-secondary tracking-tight">
+            Katalog Perangkat &amp; Item Elektronik
+          </h2>
+
+          <p class="text-sm text-secondary-muted mt-3 leading-relaxed">
+            Eksplorasi lini perangkat elektronik komersial bergaransi resmi ATPM. Lihat spesifikasi, harga satuan resmi, serta buat tiket pemesanan langsung dengan pembayaran tanda jadi QRIS.
+          </p>
+
+          <!-- Category Filter Buttons -->
+          <div class="mt-8 flex flex-wrap justify-center gap-2">
+            <button onclick="filterCatalog('all')" class="cat-btn active px-4 py-2 rounded-xl text-xs font-bold bg-primary text-white shadow-sm transition-all" data-cat="all">Semua Item</button>
+            <button onclick="filterCatalog('display')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-secondary-muted hover:bg-surface-subdued border border-secondary/10 transition-all" data-cat="display">Commercial Display</button>
+            <button onclick="filterCatalog('hvac')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-secondary-muted hover:bg-surface-subdued border border-secondary/10 transition-all" data-cat="hvac">HVAC &amp; Pendingin</button>
+            <button onclick="filterCatalog('av')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-secondary-muted hover:bg-surface-subdued border border-secondary/10 transition-all" data-cat="av">Audio-Visual Meeting</button>
+            <button onclick="filterCatalog('iot')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-secondary-muted hover:bg-surface-subdued border border-secondary/10 transition-all" data-cat="iot">Smart Office &amp; IoT</button>
+          </div>
+        </div>
+
+        <!-- Catalog Items Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Item 1: Samsung Flip Pro 65" -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="display">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/display-65.svg" alt="Samsung Flip Pro 65" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">SAMSUNG</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">Commercial Display</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">Samsung Flip Pro 65" 4K UHD Interactive Display</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Layar sentuh interaktif cerdas 65 inch beresolusi 4K UHD dengan 20-point multi-touch dan wireless mirroring.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Resolusi 4K UHD (3840 x 2160)</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>20-Point Multi-Touch Simultan</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Resmi Samsung ATPM 3 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 28.500.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 500.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('Samsung Flip Pro 65\' 4K UHD', 28500000, 500000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20Samsung%20Flip%20Pro%2065%20inch." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: LG Video Wall 55" -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="display">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/videowall.svg" alt="LG Video Wall 55" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">LG</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">Commercial Display</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">LG 55" Extreme Narrow Bezel Video Wall (0.88mm)</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Panel video wall 55 inch dengan bezel ultra tipis 0.88mm dan kecerahan 700 nits untuk command center 24/7.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Bezel 0.88mm Seamless</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Panel IPS 700 Nits Anti-Glare</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Resmi LG Indonesia 3 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 36.000.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 500.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('LG 55\' Video Wall (0.88mm)', 36000000, 500000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20LG%2055%20inch%20Video%20Wall." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Daikin VRF 10 PK -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="hvac">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/hvac-vrf.svg" alt="Daikin VRF 10 PK" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">DAIKIN</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">HVAC &amp; Tata Udara</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">Daikin VRF Central Inverter Outdoor Unit 10 PK</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Sistem pendingin multi-split cerdas untuk gedung perkantoran dan fasilitas industri dengan efisiensi daya tinggi.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Kapasitas 10 PK Inverter Efisiensi Tinggi</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Dukungan s/d 16 Unit Indoor</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Kompresor Daikin 5 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 45.000.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 750.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('Daikin VRF Central Inverter 10 PK', 45000000, 750000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20Daikin%20VRF%2010%20PK." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Sony 4K PTZ Bar -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="av">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/conference-bar.svg" alt="Sony 4K PTZ Bar" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">SONY</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">Audio-Visual Meeting</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">Sony 4K PTZ AI Video Conference Soundbar</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Soundbar all-in-one dengan kamera 4K sensor Sony Exmor, AI speaker tracking, dan beamforming mic 6 meter.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Kamera 4K Ultra HD AI Auto-Framing</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>6 Beamforming Mic Array (6 Meter)</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Resmi Sony Indonesia 2 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 18.750.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 350.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('Sony 4K PTZ AI Conference Bar', 18750000, 350000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20Sony%204K%20Conference%20Bar." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Bosch Dicentis -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="av">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/bosch-sound.svg" alt="Bosch Dicentis" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">BOSCH</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">Audio-Visual Meeting</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">Bosch Dicentis Wireless Conference System</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Mikrofon rapat nirkabel dengan layar sentuh 4.3 inch untuk voting dan transmisi audio bebas interferensi.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Enkripsi WPA2 Wi-Fi Anti Sadap</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Layar Sentuh 4.3" Voting &amp; Speech</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Resmi Bosch 2 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 14.500.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 300.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('Bosch Dicentis Wireless Mic', 14500000, 300000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20Bosch%20Dicentis%20Wireless." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Panasonic IoT Hub -->
+          <div class="prod-card bg-white rounded-2xl border border-secondary/15 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col justify-between" data-category="iot">
+            <div>
+              <div class="relative aspect-[4/3] bg-surface-subdued p-6 flex items-center justify-center border-b border-secondary/10">
+                <img src="public/images/products/smart-iot.svg" alt="Panasonic IoT Hub" class="w-full h-full object-contain" />
+                <span class="absolute top-4 left-4 px-2.5 py-0.5 rounded-lg bg-secondary text-white text-[11px] font-extrabold">PANASONIC</span>
+                <span class="absolute top-4 right-4 px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">Ready Stock</span>
+              </div>
+              <div class="p-6">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary block mb-1">Smart Office &amp; IoT</span>
+                <h3 class="text-base font-bold text-secondary leading-snug">Panasonic Smart IoT Building Automation Hub</h3>
+                <p class="text-xs text-secondary-muted mt-2 line-clamp-2">Sistem otomatisasi suhu, penerangan, dan daya gedung perkantoran terintegrasi dengan pemantauan cloud.</p>
+                <div class="mt-4 pt-3 border-t border-secondary/10 space-y-1.5 text-[11px] text-secondary-muted">
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Kontrol Suhu &amp; Listrik Otomatis</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Penghematan Konsumsi Daya s/d 35%</span></div>
+                  <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-emerald-600 text-[14px]">check_circle</span><span>Garansi Resmi Panasonic 2 Tahun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 mb-4 flex items-baseline justify-between">
+                <div>
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Harga Unit Resmi</span>
+                  <span class="text-lg font-extrabold text-secondary">Rp 12.000.000</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] text-secondary-muted uppercase font-bold block">Tanda Jadi QRIS</span>
+                  <span class="text-xs font-bold text-primary">DP Rp 250.000</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="orderSpecificProduct('Panasonic Smart IoT Hub', 12000000, 250000)" class="py-2.5 px-3 rounded-xl bg-primary hover:bg-primary-dark text-white text-xs font-bold transition-all shadow-sm flex items-center justify-center gap-1.5">
+                  <span>Pesan Item</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+                </button>
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20tertarik%20dengan%20Panasonic%20Smart%20IoT%20Hub." target="_blank" class="py-2.5 px-3 rounded-xl bg-white hover:bg-surface-subdued text-secondary text-xs font-semibold border border-secondary/15 transition-colors flex items-center justify-center gap-1">
+                  <span>Tanya WA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SPECIFICATION MATRIX TABLE -->
+    <section id="specifications" class="py-20 bg-white border-t border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Komparasi Spesifikasi</span>
+          <h2 class="text-3xl font-extrabold text-secondary tracking-tight mt-3">Matriks Layanan &amp; Jaminan SLA Garansi</h2>
+          <p class="text-sm text-secondary-muted mt-2">Perbandingan komprehensif hak layanan, waktu respon teknis, dan unit cadangan sesuai tingkat kontrak.</p>
+        </div>
+
+        <div class="overflow-x-auto border border-secondary/15 rounded-2xl shadow-sm">
+          <table class="w-full text-left text-xs text-secondary">
+            <thead class="bg-surface-subdued text-secondary font-bold border-b border-secondary/10">
+              <tr>
+                <th class="py-4 px-4 sm:px-6">Parameter Layanan</th>
+                <th class="py-4 px-4">Retail Konsumen</th>
+                <th class="py-4 px-4 bg-secondary-container/40 text-primary">Enterprise B2B</th>
+                <th class="py-4 px-4">Smart Automation</th>
+                <th class="py-4 px-4">Kontrak Maintenance SLA</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-secondary/10">
+              <tr>
+                <td class="py-3.5 px-4 sm:px-6 font-semibold">Respon Kunjungan Teknisi</td>
+                <td class="py-3.5 px-4 text-secondary-muted">Maks. 48 Jam Kerja</td>
+                <td class="py-3.5 px-4 font-bold text-primary bg-secondary-container/20">Maks. 8 Jam Kerja</td>
+                <td class="py-3.5 px-4 text-secondary-muted">Maks. 12 Jam Kerja</td>
+                <td class="py-3.5 px-4 font-bold text-secondary">Maks. 4 Jam (24/7)</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 sm:px-6 font-semibold">Unit Cadangan Sementara (Backup)</td>
+                <td class="py-3.5 px-4 text-secondary-muted">Tidak Termasuk</td>
+                <td class="py-3.5 px-4 font-bold text-primary bg-secondary-container/20">Tersedia untuk Display</td>
+                <td class="py-3.5 px-4 text-secondary-muted">Penggantian Sensor</td>
+                <td class="py-3.5 px-4 font-bold text-secondary">100% Seluruh Komponen</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 sm:px-6 font-semibold">Inspeksi Pemeliharaan Berkala</td>
+                <td class="py-3.5 px-4 text-secondary-muted">Berdasarkan Panggilan</td>
+                <td class="py-3.5 px-4 font-bold text-primary bg-secondary-container/20">1x Per 3 Bulan</td>
+                <td class="py-3.5 px-4 text-secondary-muted">1x Per 2 Bulan</td>
+                <td class="py-3.5 px-4 font-bold text-secondary">1x Setiap Bulan</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 sm:px-6 font-semibold">Jaminan Suku Cadang Asli ATPM</td>
+                <td class="py-3.5 px-4 text-secondary-muted">1 Tahun</td>
+                <td class="py-3.5 px-4 font-bold text-primary bg-secondary-container/20">3 Tahun Penuh</td>
+                <td class="py-3.5 px-4 text-secondary-muted">2 Tahun Penuh</td>
+                <td class="py-3.5 px-4 font-bold text-secondary">Hingga 5 Tahun Kontrak</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: PORTOFOLIO PROYEK -->
+    <section id="portfolio" class="py-20 bg-surface border-t border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Studi Kasus &amp; Klien</span>
+          <h2 class="text-3xl font-extrabold text-secondary tracking-tight mt-3">Implementasi Nyata di Lapangan</h2>
+          <p class="text-sm text-secondary-muted mt-2">Dukungan infrastruktur audio-visual dan tata udara untuk berbagai fasilitas vital di Indonesia.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-2xl bg-white border border-secondary/10 shadow-sm">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-primary">MRT Jakarta • 2023</span>
+            <h3 class="text-sm font-bold text-secondary mt-1">Video Wall Command Center 13 Stasiun</h3>
+            <p class="text-xs text-secondary-muted mt-2">Instalasi 48 unit display komersial 24/7 dengan kalibrasi warna tingkat presisi tinggi.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white border border-secondary/10 shadow-sm">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-primary">Telkom Landmark • 2024</span>
+            <h3 class="text-sm font-bold text-secondary mt-1">Integrasi Smart Hybrid Conference Room</h3>
+            <p class="text-xs text-secondary-muted mt-2">18 ruang rapat cerdas dengan auto-tracking camera 4K dan peredam gema otomatis.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white border border-secondary/10 shadow-sm">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-primary">Kementerian BUMN • 2023</span>
+            <h3 class="text-sm font-bold text-secondary mt-1">Sistem Otomasi HVAC Multi-Zone</h3>
+            <p class="text-xs text-secondary-muted mt-2">Penghematan konsumsi daya pendingin udara gedung hingga 28% secara berkelanjutan.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white border border-secondary/10 shadow-sm">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-primary">RS Premier Bintaro • 2024</span>
+            <h3 class="text-sm font-bold text-secondary mt-1">Layar Sentuh Medis &amp; Digital Signage</h3>
+            <p class="text-xs text-secondary-muted mt-2">Sistem antrean cerdas dan display ruang operasi terhubung sentral dengan SLA 99.9%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: BERITA & ARTIKEL -->
+    <section id="news" class="py-20 bg-white border-t border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Newsroom &amp; Wawasan</span>
+          <h2 class="text-3xl font-extrabold text-secondary tracking-tight mt-3">Artikel Teknologi &amp; Pembaruan Perusahaan</h2>
+          <p class="text-sm text-secondary-muted mt-2">Wawasan praktis seputar efisiensi daya, tren smart office, dan inovasi perangkat audio-visual.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <article class="p-6 rounded-2xl bg-surface border border-secondary/10 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-[10px] font-bold text-primary">SMART OFFICE • 10 NOV 2026</span>
+            <h3 class="text-base font-bold text-secondary mt-2">Transformasi Ruang Rapat: Mengapa Layar Sentuh Menggantikan Proyektor</h3>
+            <p class="text-xs text-secondary-muted mt-2">Panduan komprehensif mengoptimalkan ruang kolaborasi bisnis masa kini dengan display multi-touch 4K.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-surface border border-secondary/10 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-[10px] font-bold text-primary">EFISIENSI DAYA • 08 NOV 2026</span>
+            <h3 class="text-base font-bold text-secondary mt-2">5 Cara Memastikan Perangkat Elektronik Awet Hingga 10 Tahun</h3>
+            <p class="text-xs text-secondary-muted mt-2">Tips praktis penanganan fluktuasi tegangan listrik dan jadwal pembersihan filter sistem pendingin udara.</p>
+          </article>
+          <article class="p-6 rounded-2xl bg-surface border border-secondary/10 shadow-sm hover:shadow-md transition-shadow">
+            <span class="text-[10px] font-bold text-primary">KORPORASI • 05 NOV 2026</span>
+            <h3 class="text-base font-bold text-secondary mt-2">PT. Rahmat Perluas Jaringan Service Center di 5 Kota Besar</h3>
+            <p class="text-xs text-secondary-muted mt-2">Peningkatan standar SLA untuk memastikan perbaikan perangkat tuntas dalam waktu maksimal 48 jam.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: FAQ -->
+    <section id="faq" class="py-20 bg-surface border-t border-secondary/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Bantuan &amp; Pertanyaan</span>
+          <h2 class="text-3xl font-extrabold text-secondary tracking-tight mt-3">Tanya Jawab Seputar Pengadaan</h2>
+        </div>
+
+        <div class="space-y-4">
+          <details class="bg-white p-5 rounded-2xl border border-secondary/10 group shadow-sm cursor-pointer">
+            <summary class="font-bold text-sm text-secondary flex items-center justify-between list-none">
+              <span>Apakah semua produk yang didistribusikan PT. Rahmat bergaransi resmi?</span>
+              <span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="text-xs text-secondary-muted mt-3 leading-relaxed">
+              Ya, 100% unit yang kami sediakan diimpor dan didistribusikan langsung melalui agen tunggal pemegang merk (ATPM) resmi di Indonesia seperti Samsung, LG, Daikin, dan Sony dengan kartu garansi terdaftar.
+            </p>
+          </details>
+
+          <details class="bg-white p-5 rounded-2xl border border-secondary/10 group shadow-sm cursor-pointer">
+            <summary class="font-bold text-sm text-secondary flex items-center justify-between list-none">
+              <span>Bagaimana mekanisme pemesanan dan pembayaran tanda jadi via QRIS?</span>
+              <span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="text-xs text-secondary-muted mt-3 leading-relaxed">
+              Anda cukup memilih item produk di katalog atau paket survei, mengisi form identitas, lalu melakukan scan QRIS resmi PT. Rahmat. Bukti transaksi dapat dikirimkan langsung ke admin WhatsApp untuk verifikasi instan.
+            </p>
+          </details>
+
+          <details class="bg-white p-5 rounded-2xl border border-secondary/10 group shadow-sm cursor-pointer">
+            <summary class="font-bold text-sm text-secondary flex items-center justify-between list-none">
+              <span>Apakah PT. Rahmat melayani tender dan penagihan bertahap (Term of Payment)?</span>
+              <span class="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="text-xs text-secondary-muted mt-3 leading-relaxed">
+              Tentu. Kami memiliki legalitas lengkap (SIUP, NIB, NPWP Perusahaan, PKP) untuk memenuhi persyaratan pengadaan korporat swasta dan BUMN dengan opsi pembayaran bertahap (ToP 30-60 hari) setelah verifikasi kredit.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: KONTAK & PETA GOOGLE MAPS -->
+    <section id="contact" class="py-20 bg-white border-t border-secondary/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-primary bg-secondary-container/60 px-3 py-1 rounded-full">Hubungi Kami</span>
+          <h2 class="text-3xl font-extrabold text-secondary tracking-tight mt-3">Konsultasi Kebutuhan &amp; Kunjungan Showroom</h2>
+          <p class="text-sm text-secondary-muted mt-2">Tim spesialis kami siap mendampingi perencanaan kebutuhan sistem elektronik dan penjadwalan survei teknis.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Contact Info Column -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="p-6 rounded-2xl bg-surface border border-secondary/10 space-y-4">
+              <h3 class="text-base font-bold text-secondary">Kantor Pusat &amp; Fasilitas Perakitan</h3>
+              
+              <div class="flex items-start gap-3 text-xs text-secondary">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">location_on</span>
+                <div>
+                  <span class="font-bold block">Alamat Fasilitas:</span>
+                  <p class="text-secondary-muted mt-0.5 leading-relaxed">
+                    Kawasan Industri Delta Silicon 2, Jl. Pinang Blok F 17 No. 2, Cicau, Kec. Cikarang Pusat, Kabupaten Bekasi, Jawa Barat 17531
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 text-xs text-secondary">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">call</span>
+                <div>
+                  <span class="font-bold block">Telepon / WhatsApp Resmi:</span>
+                  <a href="https://wa.me/6287732824169" target="_blank" class="text-primary font-bold hover:underline mt-0.5 block">
+                    +62 877-3282-4169
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 text-xs text-secondary">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">mail</span>
+                <div>
+                  <span class="font-bold block">Email Korespondensi:</span>
+                  <span class="text-secondary-muted mt-0.5 block">corporate@rahmat.co.id</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 text-xs text-secondary">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">schedule</span>
+                <div>
+                  <span class="font-bold block">Jam Operasional:</span>
+                  <span class="text-secondary-muted mt-0.5 block">Senin – Sabtu: 08.30 – 18.00 WIB</span>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20ingin%20konsultasi%20pengadaan%20elektronik." target="_blank" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-all shadow-sm flex items-center justify-center gap-2">
+                  <span class="material-symbols-outlined text-[18px]">chat</span>
+                  <span>Chat Langsung via WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Responsive Google Maps Embed -->
+            <div class="rounded-2xl overflow-hidden border border-secondary/15 shadow-sm h-64 w-full bg-surface-subdued">
+              <iframe
+                title="Peta Lokasi PT. Rahmat di Delta Silicon 2 Cikarang"
+                src="https://maps.google.com/maps?q=-6.3602242,107.1449634&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="lg:col-span-7 bg-surface p-6 sm:p-8 rounded-2xl border border-secondary/10">
+            <h3 class="text-base font-bold text-secondary mb-2">Kirim Pesan Penawaran Proyek</h3>
+            <p class="text-xs text-secondary-muted mb-6">Isi formulir berikut untuk diteruskan langsung ke tim engineer pengadaan kami via WhatsApp.</p>
+
+            <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold text-secondary mb-1">Nama Lengkap / Instansi:</label>
+                <input id="cfName" type="text" required placeholder="Contoh: Bpk. Rian - PT. Mega Jaya" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-secondary mb-1">Nomor WhatsApp Aktif:</label>
+                  <input id="cfPhone" type="tel" required placeholder="Contoh: 081234567890" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-secondary mb-1">Kategori Layanan:</label>
+                  <select id="cfService" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary font-medium">
+                    <option>Pengadaan Commercial Display &amp; Videowall</option>
+                    <option>Sistem Pendingin Industri HVAC / VRF</option>
+                    <option>Audio-Visual Smart Meeting Room</option>
+                    <option>Kontrak Service &amp; Maintenance SLA</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-secondary mb-1">Rincian Kebutuhan Proyek:</label>
+                <textarea id="cfMessage" rows="4" required placeholder="Tuliskan estimasi jumlah unit, lokasi gedung, atau target waktu implementasi..." class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-4 rounded-xl bg-primary hover:bg-primary-dark text-white font-bold text-xs transition-all shadow-md flex items-center justify-center gap-2">
+                <span>Kirim Pesan ke Tim Engineer via WhatsApp</span>
+                <span class="material-symbols-outlined text-[16px]">send</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CORPORATE DARK FOOTER -->
+  <footer class="bg-secondary text-white border-t border-white/10 pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-white/10">
+        <div class="space-y-4">
+          <div class="h-8 w-36">
+            <img src="public/images/logo.png" alt="PT. Rahmat Logo" class="h-full w-auto object-contain brightness-0 invert" onerror="this.src='https://via.placeholder.com/140x36?text=PT.+RAHMAT'" />
+          </div>
+          <p class="text-xs text-white/70 leading-relaxed">
+            Pusat distribusi dan integrasi teknologi elektronik terdepan bergaransi resmi ATPM sejak 1999.
+          </p>
+        </div>
+
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-primary-fixed block mb-3">Navigasi Utama</span>
+          <ul class="space-y-2 text-xs text-white/70">
+            <li><a href="#home" class="hover:text-white transition-colors">Home / Beranda</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Layanan Spesialis</a></li>
+            <li><a href="#catalog" class="hover:text-white transition-colors">Katalog &amp; Harga Item</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Kontak &amp; Lokasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-primary-fixed block mb-3">Layanan Enterprise</span>
+          <ul class="space-y-2 text-xs text-white/70">
+            <li>Commercial Display &amp; Video Wall</li>
+            <li>HVAC VRF Inverter Multi-Split</li>
+            <li>Smart Audio-Visual Meeting</li>
+            <li>Kontrak Maintenance SLA 24/7</li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-primary-fixed block mb-3">Kontak Resmi</span>
+          <p class="text-xs text-white/70 leading-relaxed mb-2">
+            Kawasan Industri Delta Silicon 2, Cikarang Pusat, Kab. Bekasi 17531
+          </p>
+          <span class="text-xs font-bold text-white block">WA: +62 877-3282-4169</span>
+          <span class="text-xs text-white/70 block">Email: corporate@rahmat.co.id</span>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/50 gap-4">
+        <p>&copy; 2026 PT. Rahmat Electronics Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
+        <div class="flex items-center gap-4">
+          <a href="#specifications" class="hover:text-white">Jaminan Garansi</a>
+          <a href="#faq" class="hover:text-white">Tanya Jawab</a>
+          <button onclick="openLoginModal()" class="hover:text-white">Portal Masuk</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/6287732824169?text=Halo%20Admin%20PT.%20Rahmat,%20saya%20ingin%20berkonsultasi." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Resmi" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl flex items-center justify-center transition-transform hover:scale-110">
+    <span class="material-symbols-outlined text-[30px]">chat</span>
+  </a>
+
+  <!-- MODAL 1: PEMESANAN & PEMBAYARAN QRIS INTERAKTIF -->
+  <div id="orderModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-secondary/15 my-8">
+      <div class="flex items-center justify-between pb-4 border-b border-secondary/10">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[22px]">qr_code_2</span>
+          <h3 class="text-base sm:text-lg font-bold text-secondary">Form Pemesanan &amp; Pembayaran QRIS</h3>
+        </div>
+        <button onclick="closeOrderModal()" class="p-1 rounded-lg text-secondary-muted hover:text-secondary hover:bg-surface-subdued">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div class="py-4 space-y-4">
+        <!-- Selected Item Details -->
+        <div>
+          <label class="block text-xs font-bold text-secondary mb-1">Item / Layanan yang Dipesan:</label>
+          <select id="modalItemSelect" onchange="calculateModalTotal()" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-surface-subdued text-secondary font-bold focus:outline-none focus:ring-2 focus:ring-primary">
+            <option value="28500000" data-deposit="500000">Samsung Flip Pro 65" 4K UHD (Rp 28.500.000 / unit)</option>
+            <option value="36000000" data-deposit="500000">LG 55" Extreme Narrow Video Wall 0.88mm (Rp 36.000.000 / unit)</option>
+            <option value="45000000" data-deposit="750000">Daikin VRF Inverter Outdoor 10 PK (Rp 45.000.000 / unit)</option>
+            <option value="18750000" data-deposit="350000">Sony 4K PTZ AI Conference Bar (Rp 18.750.000 / unit)</option>
+            <option value="14500000" data-deposit="300000">Bosch Dicentis Wireless Mic Unit (Rp 14.500.000 / unit)</option>
+            <option value="12000000" data-deposit="250000">Panasonic Smart IoT Building Hub (Rp 12.000.000 / unit)</option>
+            <option value="0" data-deposit="150000">Booking Survei Teknis Lapangan (DP Survei Rp 150.000)</option>
+          </select>
+        </div>
+
+        <!-- Quantity Counter -->
+        <div class="p-3.5 rounded-xl bg-surface-subdued border border-secondary/10 flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold text-secondary block">Jumlah Kuantitas Unit:</span>
+            <span class="text-[11px] text-secondary-muted">Total nilai barang dan tanda jadi terhitung otomatis</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="changeModalQty(-1)" class="w-8 h-8 rounded-lg bg-white border border-secondary/20 font-bold hover:bg-secondary-container/40">-</button>
+            <span id="modalQtyDisplay" class="w-10 text-center text-sm font-extrabold text-secondary">1</span>
+            <button type="button" onclick="changeModalQty(1)" class="w-8 h-8 rounded-lg bg-white border border-secondary/20 font-bold hover:bg-secondary-container/40">+</button>
+          </div>
+        </div>
+
+        <!-- Price Breakdown -->
+        <div class="p-4 rounded-xl bg-secondary-container/30 border border-primary/20 space-y-2 text-xs">
+          <div class="flex justify-between text-secondary-muted">
+            <span>Estimasi Nilai Barang Total:</span>
+            <span id="modalTotalGoods" class="font-bold text-secondary">Rp 28.500.000</span>
+          </div>
+          <div class="flex justify-between text-secondary font-bold text-sm pt-2 border-t border-primary/10">
+            <span>Tanda Jadi QRIS (Bayar Sekarang):</span>
+            <span id="modalTotalDeposit" class="font-extrabold text-primary text-base">Rp 500.000</span>
+          </div>
+        </div>
+
+        <!-- Customer Identity -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-secondary mb-1">Nama Pemesan / PT:</label>
+            <input id="modalName" type="text" required placeholder="Bpk. Rian - PT. Mega Solusi" class="w-full px-3 py-2 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-secondary mb-1">Nomor WhatsApp:</label>
+            <input id="modalPhone" type="tel" required placeholder="0812-3456-7890" class="w-full px-3 py-2 rounded-xl border border-secondary/15 text-xs bg-white text-secondary focus:outline-none focus:ring-2 focus:ring-primary" />
+          </div>
+        </div>
+
+        <!-- QRIS Display Box -->
+        <div class="p-4 rounded-2xl bg-white border border-secondary/15 shadow-inner text-center">
+          <span class="text-[10px] font-bold uppercase tracking-wider text-secondary-muted block mb-1">Scan QRIS Standar Bank Indonesia</span>
+          <div class="w-36 h-36 mx-auto border border-secondary/10 rounded-xl p-1 bg-surface flex items-center justify-center">
+            <img src="public/images/qris-pt-rahmat.svg" alt="QRIS PT. Rahmat" class="w-full h-full object-contain" />
+          </div>
+          <span class="text-xs font-bold text-secondary block mt-2">PT. RAHMAT ELECTRONICS INDONESIA</span>
+          <span class="text-[10px] text-secondary-muted">NMID: ID1020261110099 • BCA, Mandiri, BRI, BNI, GoPay, OVO, Dana</span>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-secondary/10 flex flex-col sm:flex-row gap-3">
+        <button onclick="confirmModalOrderWhatsApp()" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-all shadow-md flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]">chat</span>
+          <span>Konfirmasi &amp; Kirim Bukti ke WhatsApp</span>
+        </button>
+        <button onclick="closeOrderModal()" class="py-3 px-4 rounded-xl bg-surface-subdued text-secondary font-semibold text-xs hover:bg-secondary-container/40">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: PORTAL MASUK KARYAWAN -->
+  <div id="loginModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-secondary/15 animate-fadeIn">
+      <div class="flex items-center justify-between pb-3 border-b border-secondary/10 mb-5">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]">lock</span>
+          <h3 class="text-base font-bold text-secondary">Portal Masuk Karyawan &amp; Klien</h3>
+        </div>
+        <button onclick="closeLoginModal()" class="p-1 rounded-lg text-secondary-muted hover:text-secondary">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <form onsubmit="handleModalLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-secondary mb-1">Alamat Email:</label>
+          <input id="loginEmail" type="email" required placeholder="nama@perusahaan.com" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-surface-subdued text-secondary focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-secondary mb-1">Kata Sandi:</label>
+          <input id="loginPassword" type="password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl border border-secondary/15 text-xs bg-surface-subdued text-secondary focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary" />
+        </div>
+        <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-primary hover:bg-primary-dark text-white font-bold text-xs transition-all shadow-sm">
+          Masuk ke Portal
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Fade out preloader on window load
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        var preloader = document.getElementById("preloader");
+        if (preloader) preloader.classList.add("fade-out");
+      }, 300);
+    });
+
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+      var menu = document.getElementById("mobileMenu");
+      if (menu) menu.classList.toggle("hidden");
+    }
+
+    // Catalog category filtering
+    function filterCatalog(category) {
+      var buttons = document.querySelectorAll(".cat-btn");
+      buttons.forEach(function (btn) {
+        if (btn.getAttribute("data-cat") === category) {
+          btn.className = "cat-btn active px-4 py-2 rounded-xl text-xs font-bold bg-primary text-white shadow-sm transition-all";
+        } else {
+          btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-secondary-muted hover:bg-surface-subdued border border-secondary/10 transition-all";
+        }
+      });
+
+      var cards = document.querySelectorAll(".prod-card");
+      cards.forEach(function (card) {
+        if (category === "all" || card.getAttribute("data-category") === category) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+
+    // Modal Order state
+    var currentModalQty = 1;
+
+    function openOrderModal() {
+      var modal = document.getElementById("orderModal");
+      if (modal) modal.classList.remove("hidden");
+      calculateModalTotal();
+    }
+
+    function closeOrderModal() {
+      var modal = document.getElementById("orderModal");
+      if (modal) modal.classList.add("hidden");
+    }
+
+    function orderSpecificProduct(name, price, deposit) {
+      openOrderModal();
+      var select = document.getElementById("modalItemSelect");
+      if (select) {
+        for (var i = 0; i < select.options.length; i++) {
+          if (select.options[i].text.indexOf(name) !== -1) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      currentModalQty = 1;
+      calculateModalTotal();
+    }
+
+    function changeModalQty(delta) {
+      currentModalQty = Math.max(1, currentModalQty + delta);
+      var display = document.getElementById("modalQtyDisplay");
+      if (display) display.innerText = currentModalQty;
+      calculateModalTotal();
+    }
+
+    function calculateModalTotal() {
+      var select = document.getElementById("modalItemSelect");
+      if (!select) return;
+      var selectedOpt = select.options[select.selectedIndex];
+      var unitPrice = parseInt(selectedOpt.value, 10) || 0;
+      var unitDeposit = parseInt(selectedOpt.getAttribute("data-deposit"), 10) || 150000;
+
+      var totalGoods = unitPrice * currentModalQty;
+      var totalDeposit = unitDeposit * currentModalQty;
+
+      var goodsElem = document.getElementById("modalTotalGoods");
+      var depositElem = document.getElementById("modalTotalDeposit");
+
+      if (goodsElem) goodsElem.innerText = "Rp " + totalGoods.toLocaleString("id-ID");
+      if (depositElem) depositElem.innerText = "Rp " + totalDeposit.toLocaleString("id-ID");
+    }
+
+    function confirmModalOrderWhatsApp() {
+      var select = document.getElementById("modalItemSelect");
+      var itemTitle = select.options[select.selectedIndex].text;
+      var depositElem = document.getElementById("modalTotalDeposit");
+      var depositText = depositElem ? depositElem.innerText : "Rp 500.000";
+
+      var name = document.getElementById("modalName").value.trim() || "Klien";
+      var phone = document.getElementById("modalPhone").value.trim() || "-";
+
+      var text = "Halo Admin PT. Rahmat, saya ingin konfirmasi pesanan dan pembayaran QRIS:%0A" +
+                 "- Nama: " + encodeURIComponent(name) + "%0A" +
+                 "- WhatsApp: " + encodeURIComponent(phone) + "%0A" +
+                 "- Item: " + encodeURIComponent(itemTitle) + "%0A" +
+                 "- Qty: " + currentModalQty + " unit%0A" +
+                 "- Tanda Jadi QRIS: " + encodeURIComponent(depositText) + "%0A%0A" +
+                 "Mohon verifikasi dan info jadwal proses selanjutnya. Terima kasih.";
+
+      window.open("https://wa.me/6287732824169?text=" + text, "_blank");
+    }
+
+    // Modal Login
+    function openLoginModal() {
+      var modal = document.getElementById("loginModal");
+      if (modal) modal.classList.remove("hidden");
+    }
+
+    function closeLoginModal() {
+      var modal = document.getElementById("loginModal");
+      if (modal) modal.classList.add("hidden");
+    }
+
+    function handleModalLogin(e) {
+      e.preventDefault();
+      alert("Akses portal karyawan telah terhubung ke sistem verifikasi server PT. Rahmat.");
+      closeLoginModal();
+    }
+
+    // Contact Form Handler
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      var name = document.getElementById("cfName").value.trim();
+      var phone = document.getElementById("cfPhone").value.trim();
+      var service = document.getElementById("cfService").value;
+      var message = document.getElementById("cfMessage").value.trim();
+
+      var text = "Halo Admin PT. Rahmat, saya ingin mengajukan penawaran proyek:%0A" +
+                 "- Nama: " + encodeURIComponent(name) + "%0A" +
+                 "- WhatsApp: " + encodeURIComponent(phone) + "%0A" +
+                 "- Layanan: " + encodeURIComponent(service) + "%0A" +
+                 "- Pesan: " + encodeURIComponent(message);
+
+      window.open("https://wa.me/6287732824169?text=" + text, "_blank");
+    }
+  </script>
+</body>
+</html>
