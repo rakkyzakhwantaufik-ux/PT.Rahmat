@@ -51,3 +51,4 @@ Posisi saat ini: **STEP 3 - Sistem Pemesanan & Pembayaran QRIS (Selesai)**
   - [x] Verifikasi QA rilis & build produksi (Exit code 0, 20+ routes)
   - [x] Panduan deploy ke Vercel di `documentation/SETUP.md`
 - [x] FASE 5 - Pembaruan Alamat & Nomor Kontak Baru Berhasil Diintegrasikan ke Seluruh Bagian Web
+- [x] FASE 6 - Penerbitan Web Online ke GitHub Pages (Cabang `main` dan cabang khusus `gh-pages` terbit dengan `index.html`, katalog harga transparan, dan sistem pemesanan QRIS aktif)
